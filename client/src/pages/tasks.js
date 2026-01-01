@@ -19,8 +19,10 @@ function Tasks() {
   // Fetch tasks
   const fetchTasks = async (page) => {
     try {
+      //get username from localStorage
+      const username = localStorage.getItem("username");
       const res = await axios.get(
-        apiUrl+`tasks?page=${page}&limit=${limit}`
+        apiUrl+`tasks?page=${page}&limit=${limit}&username=${username}`
       );
       setTasks(res.data.tasks);
       setTotalPages(res.data.totalPages);
