@@ -61,12 +61,12 @@ Mongoose
 📁 Project Structure
 task-management-system/
 │
-├── frontend/
+├── client/
 │   ├── src/
 │   ├── public/
 │   └── package.json
 │
-├── backend/
+├── server/
 │   ├── models/
 │   ├── config/
 │   ├── index.js
@@ -74,7 +74,7 @@ task-management-system/
 
 ▶️ How to Run the Project
 🔹 Frontend Setup (React)
-cd frontend
+cd client
 npm install
 npm start
 
